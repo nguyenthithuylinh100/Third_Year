@@ -1,0 +1,97 @@
+***bài kiểm tra LTTQ ***
+
+1.Tạo SQL 
+	CREATE DATABASE TenCSDL;
+Go
+	CREATE TABLE TenBang (
+    	TenCot1 KieuDuLieu [RANG BUOC],
+    	TenCot2 KieuDuLieu [RANG BUOC],
+   	 ...
+	);
+
+//thêm dữ liệu 
+
+INSERT INTO TenBang (Cot1, Cot2, Cot3, ...)
+VALUES (GiaTri1, GiaTri2, GiaTri3, ...);
+
+// xóa dữ liệu 
+
+DELETE FROM TenBang
+WHERE DieuKien;
+
+
+2.Kết nối SQL 
+
+
+
+-import file processdatabase 
+-sửa kết nối trong processdatabase 
+-sử dụng hàm docbang , capnhatduieu
+	ex:dgvKetQua.DataSource = pd.DocBang(sql);
+
+
+
+
+// lấy giá trị từ dgv kết quả 
+
+	* chọn full dòng :
+		SelectioMode = FullRowSelect (datagridview)
+
+
+private void dgv_Ketqua_CellContentClick(object sender, DataGridViewCellEventArgs e)
+{
+    // Kiểm tra người dùng có click vào dòng hợp lệ không
+    if (e.RowIndex >= 0)
+    {
+        DataGridViewRow row = dgv_Ketqua.Rows[e.RowIndex];
+
+        // Gán giá trị từ từng cột sang textbox
+        txt_MaKh.Text = row.Cells["MaKH"].Value.ToString();
+        txt_Ten.Text = row.Cells["TenKH"].Value.ToString();
+        txt_DiaChi.Text = row.Cells["DiaChi"].Value.ToString();
+        txtSotien.Text = row.Cells["TienGui"].Value.ToString();
+        cb_tgiangui.Text = row.Cells["ThoiGianGui"].Value.ToString();
+        txt_LaiSuat.Text = row.Cells["LaiSuat"].Value.ToString();
+    }
+}
+
+//Hàm Thoát 
+
+if (MessageBox.Show(
+    "Bạn có chắc chắn muốn thoát không?\nNếu có, hãy nhấn Yes; nếu không, chọn No.",
+    "Xác Nhận",
+        MessageBoxButtons.YesNo,
+            MessageBoxIcon.Question) == DialogResult.Yes)
+{
+    this.Close();
+}
+
+//Hàm Xóa 
+    private void btn_Del_Click(object sender, EventArgs e)
+    {
+        if (MessageBox.Show(
+"Bạn có chắc chắn muốn xóa không?\nNếu có, hãy nhấn Yes; nếu không, chọn No.",
+"Xác Nhận",
+    MessageBoxButtons.YesNo,
+        MessageBoxIcon.Question) == DialogResult.Yes)
+        {
+            string sql = $"DELETE FROM KH WHERE MaKH = '{txt_ID.Text}'";
+            pd.CapNhatDuLieu(sql);
+            dgvKetQua.DataSource = pd.DocBang("select * from KH");
+        }
+
+        
+    }
+
+
+//hàm thêm 
+
+private void btn_Add_Click(object sender, EventArgs e)
+{
+    string sql = $"INSERT INTO KH (MaKH, HoTen, DiaChi, TienGui, ThoiGian, LaiSuat) " +
+                 $"VALUES ('{txt_ID.Text}', N'{txt_name.Text}', N'{txt_addrerss.Text}', '{txt_price.Text}', '{cb_time.Text}', '{txt_rate.Text}')";
+
+    pd.CapNhatDuLieu(sql);
+    dgvKetQua.DataSource = pd.DocBang("SELECT * FROM KH");
+    MessageBox.Show("Thêm khách hàng thành công!");
+}

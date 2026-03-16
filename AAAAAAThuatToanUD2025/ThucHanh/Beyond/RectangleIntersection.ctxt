@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=RectangleIntersection
+comment1.params=rects
+comment1.target=java.util.Queue\ findIntersections(Interval2D[])
+comment2.params=args
+comment2.target=void\ main(java.lang.String[])
+numComments=3

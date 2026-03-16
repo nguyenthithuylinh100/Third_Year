@@ -1,0 +1,1 @@
+grant select on cau4 to PhamVietTrung

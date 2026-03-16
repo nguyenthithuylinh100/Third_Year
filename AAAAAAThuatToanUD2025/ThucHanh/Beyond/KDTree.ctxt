@@ -1,0 +1,26 @@
+#BlueJ class context
+comment0.target=KDTree
+comment1.params=
+comment1.target=KDTree()
+comment10.params=p1\ p2
+comment10.target=double\ distanceSquared(int[],\ int[])
+comment11.params=args
+comment11.target=void\ main(java.lang.String[])
+comment2.params=root\ point\ depth
+comment2.target=KDTree.Node\ insertRec(KDTree.Node,\ int[],\ int)
+comment3.params=point
+comment3.target=void\ insert(int[])
+comment4.params=root\ point\ depth
+comment4.target=boolean\ searchRec(KDTree.Node,\ int[],\ int)
+comment5.params=point
+comment5.target=boolean\ search(int[])
+comment6.params=root\ lower\ upper\ depth
+comment6.target=void\ rangeSearchRec(KDTree.Node,\ int[],\ int[],\ int)
+comment7.params=lower\ upper
+comment7.target=void\ rangeSearch(int[],\ int[])
+comment8.params=target
+comment8.target=int[]\ nearest(int[])
+comment8.text=\r\n\ H\u00E0m\ public\ \u0111\u1EC3\ ng\u01B0\u1EDDi\ d\u00F9ng\ g\u1ECDi\r\n\ @param\ target\ \u0110i\u1EC3m\ m\u1EE5c\ ti\u00EAu\ c\u1EA7n\ t\u00ECm\ h\u00E0ng\ x\u00F3m\ g\u1EA7n\ nh\u1EA5t\r\n\ @return\ T\u1ECDa\ \u0111\u1ED9\ \u0111i\u1EC3m\ g\u1EA7n\ nh\u1EA5t\ trong\ c\u00E2y\r\n
+comment9.params=node\ target\ depth
+comment9.target=void\ nearestRec(KDTree.Node,\ int[],\ int)
+numComments=12

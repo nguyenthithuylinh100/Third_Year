@@ -1,0 +1,338 @@
+<?xml version="1.0" standalone="yes"?>
+<SchoolDb>
+  <xs:schema id="SchoolDb" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="SchoolDb" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Students">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Id" type="xs:string" />
+                <xs:element name="Name" type="xs:string" minOccurs="0" />
+                <xs:element name="BirthDate" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Teachers">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Id" type="xs:string" />
+                <xs:element name="Name" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentId" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Courses">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Id" type="xs:string" />
+                <xs:element name="Name" type="xs:string" minOccurs="0" />
+                <xs:element name="TeacherId" type="xs:string" minOccurs="0" />
+                <xs:element name="RoomId" type="xs:string" minOccurs="0" />
+                <xs:element name="Credits" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Departments">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Id" type="xs:string" />
+                <xs:element name="Name" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Classes">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Id" type="xs:string" />
+                <xs:element name="Name" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentId" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Rooms">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Id" type="xs:string" />
+                <xs:element name="Name" type="xs:string" minOccurs="0" />
+                <xs:element name="Capacity" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Enrollments">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Id" type="xs:string" />
+                <xs:element name="StudentId" type="xs:string" minOccurs="0" />
+                <xs:element name="CourseId" type="xs:string" minOccurs="0" />
+                <xs:element name="EnrollDate" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Grades">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Id" type="xs:string" />
+                <xs:element name="EnrollmentId" type="xs:string" minOccurs="0" />
+                <xs:element name="Score" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+      <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+        <xs:selector xpath=".//Students" />
+        <xs:field xpath="Id" />
+      </xs:unique>
+      <xs:unique name="Teachers_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+        <xs:selector xpath=".//Teachers" />
+        <xs:field xpath="Id" />
+      </xs:unique>
+      <xs:unique name="Courses_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+        <xs:selector xpath=".//Courses" />
+        <xs:field xpath="Id" />
+      </xs:unique>
+      <xs:unique name="Departments_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+        <xs:selector xpath=".//Departments" />
+        <xs:field xpath="Id" />
+      </xs:unique>
+      <xs:unique name="Classes_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+        <xs:selector xpath=".//Classes" />
+        <xs:field xpath="Id" />
+      </xs:unique>
+      <xs:unique name="Rooms_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+        <xs:selector xpath=".//Rooms" />
+        <xs:field xpath="Id" />
+      </xs:unique>
+      <xs:unique name="Enrollments_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+        <xs:selector xpath=".//Enrollments" />
+        <xs:field xpath="Id" />
+      </xs:unique>
+      <xs:unique name="Grades_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+        <xs:selector xpath=".//Grades" />
+        <xs:field xpath="Id" />
+      </xs:unique>
+    </xs:element>
+    <xs:annotation>
+      <xs:appinfo>
+        <msdata:Relationship name="FK_Teacher_Courses" msdata:parent="Teachers" msdata:child="Courses" msdata:parentkey="Id" msdata:childkey="TeacherId" />
+        <msdata:Relationship name="FK_Department_Classes" msdata:parent="Departments" msdata:child="Classes" msdata:parentkey="Id" msdata:childkey="DepartmentId" />
+        <msdata:Relationship name="FK_Department_Teachers" msdata:parent="Departments" msdata:child="Teachers" msdata:parentkey="Id" msdata:childkey="DepartmentId" />
+        <msdata:Relationship name="FK_Student_Enrollments" msdata:parent="Students" msdata:child="Enrollments" msdata:parentkey="Id" msdata:childkey="StudentId" />
+        <msdata:Relationship name="FK_Course_Enrollments" msdata:parent="Courses" msdata:child="Enrollments" msdata:parentkey="Id" msdata:childkey="CourseId" />
+        <msdata:Relationship name="FK_Enrollment_Grades" msdata:parent="Enrollments" msdata:child="Grades" msdata:parentkey="Id" msdata:childkey="EnrollmentId" />
+        <msdata:Relationship name="FK_Room_Courses" msdata:parent="Rooms" msdata:child="Courses" msdata:parentkey="Id" msdata:childkey="RoomId" />
+      </xs:appinfo>
+    </xs:annotation>
+  </xs:schema>
+  <Students>
+    <Id>501</Id>
+    <Name>Sinh viên 1</Name>
+    <BirthDate>2004-01-01T00:00:00+07:00</BirthDate>
+  </Students>
+  <Students>
+    <Id>502</Id>
+    <Name>Sinh viên 2</Name>
+    <BirthDate>2004-02-02T00:00:00+07:00</BirthDate>
+  </Students>
+  <Students>
+    <Id>503</Id>
+    <Name>Sinh viên 3</Name>
+    <BirthDate>2004-03-03T00:00:00+07:00</BirthDate>
+  </Students>
+  <Students>
+    <Id>504</Id>
+    <Name>Sinh viên 4</Name>
+    <BirthDate>2004-04-04T00:00:00+07:00</BirthDate>
+  </Students>
+  <Students>
+    <Id>505</Id>
+    <Name>Sinh viên 5</Name>
+    <BirthDate>2004-05-05T00:00:00+07:00</BirthDate>
+  </Students>
+  <Teachers>
+    <Id>301</Id>
+    <Name>Nguyễn Văn A</Name>
+    <DepartmentId>101</DepartmentId>
+  </Teachers>
+  <Teachers>
+    <Id>302</Id>
+    <Name>Trần Thị B</Name>
+    <DepartmentId>102</DepartmentId>
+  </Teachers>
+  <Teachers>
+    <Id>303</Id>
+    <Name>Lê Văn C</Name>
+    <DepartmentId>103</DepartmentId>
+  </Teachers>
+  <Teachers>
+    <Id>304</Id>
+    <Name>Phạm Thị D</Name>
+    <DepartmentId>104</DepartmentId>
+  </Teachers>
+  <Teachers>
+    <Id>305</Id>
+    <Name>Đặng Văn E</Name>
+    <DepartmentId>105</DepartmentId>
+  </Teachers>
+  <Courses>
+    <Id>401</Id>
+    <Name>Giải tích 1</Name>
+    <TeacherId>301</TeacherId>
+    <RoomId>201</RoomId>
+    <Credits>3</Credits>
+  </Courses>
+  <Courses>
+    <Id>402</Id>
+    <Name>Văn học VN</Name>
+    <TeacherId>302</TeacherId>
+    <RoomId>202</RoomId>
+    <Credits>2</Credits>
+  </Courses>
+  <Courses>
+    <Id>403</Id>
+    <Name>Cơ học</Name>
+    <TeacherId>303</TeacherId>
+    <RoomId>203</RoomId>
+    <Credits>3</Credits>
+  </Courses>
+  <Courses>
+    <Id>404</Id>
+    <Name>Hóa đại cương</Name>
+    <TeacherId>304</TeacherId>
+    <RoomId>204</RoomId>
+    <Credits>3</Credits>
+  </Courses>
+  <Courses>
+    <Id>405</Id>
+    <Name>Sinh học cơ sở</Name>
+    <TeacherId>305</TeacherId>
+    <RoomId>205</RoomId>
+    <Credits>2</Credits>
+  </Courses>
+  <Departments>
+    <Id>101</Id>
+    <Name>Toán</Name>
+  </Departments>
+  <Departments>
+    <Id>102</Id>
+    <Name>Văn</Name>
+  </Departments>
+  <Departments>
+    <Id>103</Id>
+    <Name>Lý</Name>
+  </Departments>
+  <Departments>
+    <Id>104</Id>
+    <Name>Hóa</Name>
+  </Departments>
+  <Departments>
+    <Id>105</Id>
+    <Name>Sinh</Name>
+  </Departments>
+  <Classes>
+    <Id>601</Id>
+    <Name>Lớp T1</Name>
+    <DepartmentId>101</DepartmentId>
+  </Classes>
+  <Classes>
+    <Id>602</Id>
+    <Name>Lớp V1</Name>
+    <DepartmentId>102</DepartmentId>
+  </Classes>
+  <Classes>
+    <Id>603</Id>
+    <Name>Lớp L1</Name>
+    <DepartmentId>103</DepartmentId>
+  </Classes>
+  <Classes>
+    <Id>604</Id>
+    <Name>Lớp H1</Name>
+    <DepartmentId>104</DepartmentId>
+  </Classes>
+  <Classes>
+    <Id>605</Id>
+    <Name>Lớp S1</Name>
+    <DepartmentId>105</DepartmentId>
+  </Classes>
+  <Rooms>
+    <Id>201</Id>
+    <Name>P101</Name>
+    <Capacity>40</Capacity>
+  </Rooms>
+  <Rooms>
+    <Id>202</Id>
+    <Name>P102</Name>
+    <Capacity>35</Capacity>
+  </Rooms>
+  <Rooms>
+    <Id>203</Id>
+    <Name>P201</Name>
+    <Capacity>50</Capacity>
+  </Rooms>
+  <Rooms>
+    <Id>204</Id>
+    <Name>P202</Name>
+    <Capacity>30</Capacity>
+  </Rooms>
+  <Rooms>
+    <Id>205</Id>
+    <Name>Hội trường</Name>
+    <Capacity>100</Capacity>
+  </Rooms>
+  <Enrollments>
+    <Id>701</Id>
+    <StudentId>501</StudentId>
+    <CourseId>401</CourseId>
+    <EnrollDate>2024-09-01T00:00:00+07:00</EnrollDate>
+  </Enrollments>
+  <Enrollments>
+    <Id>702</Id>
+    <StudentId>502</StudentId>
+    <CourseId>402</CourseId>
+    <EnrollDate>2024-09-01T00:00:00+07:00</EnrollDate>
+  </Enrollments>
+  <Enrollments>
+    <Id>703</Id>
+    <StudentId>503</StudentId>
+    <CourseId>403</CourseId>
+    <EnrollDate>2024-09-01T00:00:00+07:00</EnrollDate>
+  </Enrollments>
+  <Enrollments>
+    <Id>704</Id>
+    <StudentId>504</StudentId>
+    <CourseId>404</CourseId>
+    <EnrollDate>2024-09-01T00:00:00+07:00</EnrollDate>
+  </Enrollments>
+  <Enrollments>
+    <Id>705</Id>
+    <StudentId>505</StudentId>
+    <CourseId>405</CourseId>
+    <EnrollDate>2024-09-01T00:00:00+07:00</EnrollDate>
+  </Enrollments>
+  <Grades>
+    <Id>801</Id>
+    <EnrollmentId>701</EnrollmentId>
+    <Score>8</Score>
+  </Grades>
+  <Grades>
+    <Id>802</Id>
+    <EnrollmentId>702</EnrollmentId>
+    <Score>7</Score>
+  </Grades>
+  <Grades>
+    <Id>803</Id>
+    <EnrollmentId>703</EnrollmentId>
+    <Score>9</Score>
+  </Grades>
+  <Grades>
+    <Id>804</Id>
+    <EnrollmentId>704</EnrollmentId>
+    <Score>6</Score>
+  </Grades>
+  <Grades>
+    <Id>805</Id>
+    <EnrollmentId>705</EnrollmentId>
+    <Score>8</Score>
+  </Grades>
+</SchoolDb>

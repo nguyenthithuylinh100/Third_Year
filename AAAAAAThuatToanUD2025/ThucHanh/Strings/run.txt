@@ -1,0 +1,12 @@
+count ("ABCDR")
+count ("0123456789")
+KMP ("ABABAC", "ABAABACABABACAABC")
+ByoerMoor("bcara", "abacadabrabracabracadabrabrabracad")
+GREP("(A*B|AC)D")
+NFA ("(a|(bc)*d)*", "abcbcd")
+Jfex ("sample.java")
+KWIK_VN ("cotich.docx","3")
+KMP_VN ("con bò", "ngày xưa có một con ngựa, con khỉ, con heo, con thỏ, con chó và con bò đang đi chơi với nhau một hôm nọ con khỉ bị ốm nên không đi chơi được")
+KMPfile_VN ("test.txt","cotich.txt")
+
+GREP_VN("Nguyễn.*")

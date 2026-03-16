@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=LZWFile_VN
+comment0.text=\r\n\ Phi\u00EAn\ b\u1EA3n\ s\u1EEDa\ cho\ LZW\ v\u1EDBi\ Alphabet\ ti\u1EBFng\ Vi\u1EC7t\ (C\u00E1ch\ 2).\r\n\ -\ LZW\ ho\u1EA1t\ \u0111\u1ED9ng\ tr\u00EAn\ k\u00FD\ hi\u1EC7u\ trong\ VIETNAMESE\ (index\ ->\ char).\r\n\ -\ Khi\ ghi\ output.txt\:\ chuy\u1EC3n\ String\ ->\ UTF-8\ bytes\ v\u00E0\ ghi\ t\u1EEBng\ byte\ b\u1EB1ng\ BinaryOut.write(...,\ 8).\r\n
+comment1.params=inputFile\ outputFile
+comment1.target=void\ compressFile(java.lang.String,\ java.lang.String)
+comment2.params=inFile\ outFile
+comment2.target=void\ expandFile(java.lang.String,\ java.lang.String)
+comment3.params=args
+comment3.target=void\ main(java.lang.String[])
+numComments=4

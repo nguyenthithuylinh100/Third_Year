@@ -1,0 +1,12 @@
+D:\Lập trình web\testThu\bin\Debug\testThu.exe.config
+D:\Lập trình web\testThu\bin\Debug\testThu.exe
+D:\Lập trình web\testThu\bin\Debug\testThu.pdb
+D:\Lập trình web\testThu\obj\Debug\testThu.csproj.AssemblyReference.cache
+D:\Lập trình web\testThu\obj\Debug\testThu.Properties.Resources.resources
+D:\Lập trình web\testThu\obj\Debug\testThu.csproj.GenerateResource.cache
+D:\Lập trình web\testThu\obj\Debug\testThu.csproj.CoreCompileInputs.cache
+D:\Lập trình web\testThu\obj\Debug\testThu.exe
+D:\Lập trình web\testThu\obj\Debug\testThu.pdb
+D:\Lập trình web\testThu\obj\Debug\testThu.exe.config
+D:\Lập trình web\testThu\obj\Debug\testThu.Form1.resources
+D:\Lập trình web\testThu\obj\Debug\testThu.Form2.resources

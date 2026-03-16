@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=LongestCommonSubstringVietnamese
+comment1.params=
+comment1.target=LongestCommonSubstringVietnamese()
+comment2.params=filePath
+comment2.target=java.lang.String\ readDocx(java.lang.String)
+comment3.params=s\ p\ t\ q\ alpha
+comment3.target=java.lang.String\ lcp(java.lang.String,\ int,\ java.lang.String,\ int,\ Alphabet)
+comment4.params=s\ p\ t\ q\ alpha
+comment4.target=int\ compare(java.lang.String,\ int,\ java.lang.String,\ int,\ Alphabet)
+comment5.params=s\ t\ alpha
+comment5.target=java.lang.String\ lcs(java.lang.String,\ java.lang.String,\ Alphabet)
+comment6.params=s\ alphabet
+comment6.target=java.lang.String\ normalizeForAlphabet(java.lang.String,\ Alphabet)
+comment7.params=args
+comment7.target=void\ main(java.lang.String[])
+numComments=8

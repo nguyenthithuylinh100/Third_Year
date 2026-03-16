@@ -1,0 +1,11 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+	Layout = "~/Views/Shared/NguyenThiThuyLinh_Layout.cshtml";
+}
+@model IEnumerable<NguyenThiThuyLinh_231230824.Entities.HangHoa>
+
+<form asp-controller="HangHoas" asp-action="Create" method="get">
+    <button type="submit" class="btn btn-primary">Create</button>
+</form>
+
+<partial name="NguyenThiThuyLinh_MainContent" model="Model" />

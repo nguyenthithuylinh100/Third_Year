@@ -1,0 +1,8 @@
+D:\ConsoleApp01\bin\Debug\ConsoleApp01.exe.config
+D:\ConsoleApp01\bin\Debug\ConsoleApp01.exe
+D:\ConsoleApp01\bin\Debug\ConsoleApp01.pdb
+D:\ConsoleApp01\obj\Debug\ConsoleApp01.csproj.AssemblyReference.cache
+D:\ConsoleApp01\obj\Debug\ConsoleApp01.csproj.CoreCompileInputs.cache
+D:\ConsoleApp01\obj\Debug\ConsoleApp01.exe
+D:\ConsoleApp01\obj\Debug\ConsoleApp01.pdb
+D:\ConsoleApp01\obj\Debug\ConsoleApp01.exe.config

@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=NFA_VN
+comment1.params=regexp\ alphabet
+comment1.target=NFA_VN(java.lang.String,\ Alphabet)
+comment1.text=\r\n\ Initializes\ the\ NFA_VN\ from\ the\ specified\ regular\ expression.\r\n\r\n\ @param\ \ regexp\ the\ regular\ expression\r\n
+comment2.params=txt
+comment2.target=boolean\ recognizes(java.lang.String)
+comment3.params=args
+comment3.target=void\ main(java.lang.String[])
+comment3.text=\r\n\ Unit\ tests\ the\ {@code\ NFA_VN}\ data\ type.\r\n\r\n\ @param\ args\ the\ command-line\ arguments\r\n
+numComments=4

@@ -1,0 +1,25 @@
+!
+hostname SW-A7
+!
+vlan 2
+ name GV-UTC
+vlan 3
+ name NCS-UTC
+vlan 4
+ name SER-UTC
+!
+int gi0/1
+ switchport mode trunk
+ switchport trunk allowed vlan 2,3,4
+ no shut
+!
+int fa0/1
+ switchport mode access
+ switchport access vlan 2
+ no shut
+!
+int fa0/2
+ switchport mode access
+ switchport access vlan 3
+ no shut
+!

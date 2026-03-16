@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=KMPfile_VN
+comment1.params=pat
+comment1.target=KMPfile_VN(java.lang.String)
+comment2.params=pattern
+comment2.target=KMPfile_VN(char[])
+comment3.params=pattern
+comment3.target=void\ buildDFA(char[])
+comment4.params=txt
+comment4.target=int\ search(java.lang.String)
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+numComments=6

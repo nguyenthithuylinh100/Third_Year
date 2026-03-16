@@ -1,0 +1,22 @@
+D:\myform\bin\Debug\myform.exe.config
+D:\myform\bin\Debug\myform.exe
+D:\myform\bin\Debug\myform.pdb
+D:\myform\obj\Debug\myform.csproj.AssemblyReference.cache
+D:\myform\obj\Debug\myform.Form1.resources
+D:\myform\obj\Debug\myform.Properties.Resources.resources
+D:\myform\obj\Debug\myform.csproj.GenerateResource.cache
+D:\myform\obj\Debug\myform.csproj.CoreCompileInputs.cache
+D:\myform\obj\Debug\myform.exe
+D:\myform\obj\Debug\myform.pdb
+D:\myform\obj\Debug\myform.exe.config
+D:\Nguyễn Thị Thùy Linh\bin\Debug\myform.exe.config
+D:\Nguyễn Thị Thùy Linh\bin\Debug\myform.exe
+D:\Nguyễn Thị Thùy Linh\bin\Debug\myform.pdb
+D:\Nguyễn Thị Thùy Linh\obj\Debug\myform.csproj.AssemblyReference.cache
+D:\Nguyễn Thị Thùy Linh\obj\Debug\myform.exe.config
+D:\Nguyễn Thị Thùy Linh\obj\Debug\myform.Form1.resources
+D:\Nguyễn Thị Thùy Linh\obj\Debug\myform.Properties.Resources.resources
+D:\Nguyễn Thị Thùy Linh\obj\Debug\myform.csproj.GenerateResource.cache
+D:\Nguyễn Thị Thùy Linh\obj\Debug\myform.csproj.CoreCompileInputs.cache
+D:\Nguyễn Thị Thùy Linh\obj\Debug\myform.exe
+D:\Nguyễn Thị Thùy Linh\obj\Debug\myform.pdb

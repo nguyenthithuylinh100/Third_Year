@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=KMP_VN
+comment0.text=\r\n\ \ Knuth\u2013Morris\u2013Pratt\ (KMP)\ cho\ ti\u1EBFng\ Vi\u1EC7t\r\n
+comment1.params=pat
+comment1.target=KMP_VN(java.lang.String)
+comment1.text=\r\n\ Kh\u1EDFi\ t\u1EA1o\ KMP\ v\u1EDBi\ m\u1EABu\ (String).\r\n
+comment2.params=pat
+comment2.target=void\ buildDFA(java.lang.String)
+comment2.text=\r\n\ X\u00E2y\ d\u1EF1ng\ DFA\ cho\ m\u1EABu.\r\n
+comment3.params=txt
+comment3.target=int\ search(java.lang.String)
+comment3.text=\r\n\ T\u00ECm\ ki\u1EBFm\ chu\u1ED7i\ m\u1EABu\ trong\ v\u0103n\ b\u1EA3n.\r\n\ @return\ v\u1ECB\ tr\u00ED\ b\u1EAFt\ \u0111\u1EA7u,\ ho\u1EB7c\ n\ n\u1EBFu\ kh\u00F4ng\ t\u00ECm\ th\u1EA5y\r\n
+comment4.params=args
+comment4.target=void\ main(java.lang.String[])
+comment4.text=\r\n\ Ch\u1EA1y\ ch\u01B0\u01A1ng\ tr\u00ECnh.\r\n
+numComments=5

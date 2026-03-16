@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=Huffman_Students
+comment1.params=ch\ freq
+comment1.target=HuffmanNode(java.lang.Character,\ int)
+comment2.params=
+comment2.target=boolean\ isLeaf()
+comment3.params=root\ code\ codes
+comment3.target=void\ generateCodes(HuffmanNode,\ java.lang.String,\ java.util.Map)
+comment4.params=root\ prefix\ isLeft
+comment4.target=void\ printTree(HuffmanNode,\ java.lang.String,\ boolean)
+comment5.params=root\ encoded
+comment5.target=java.lang.String\ decode(HuffmanNode,\ java.lang.String)
+comment6.params=ch
+comment6.target=java.lang.String\ getSafeCharDisplay(java.lang.Character)
+comment7.params=args
+comment7.target=void\ main(java.lang.String[])
+numComments=8

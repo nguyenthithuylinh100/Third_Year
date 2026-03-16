@@ -1,0 +1,13 @@
+D:\NguyenThiThuyLinh\bin\Debug\QLSach.mdf
+D:\NguyenThiThuyLinh\bin\Debug\QLSach_log.ldf
+D:\NguyenThiThuyLinh\bin\Debug\NguyenThiThuyLinh.exe.config
+D:\NguyenThiThuyLinh\bin\Debug\NguyenThiThuyLinh.exe
+D:\NguyenThiThuyLinh\bin\Debug\NguyenThiThuyLinh.pdb
+D:\NguyenThiThuyLinh\obj\Debug\NguyenThiThuyLinh.csproj.AssemblyReference.cache
+D:\NguyenThiThuyLinh\obj\Debug\NguyenThiThuyLinh.Form1.resources
+D:\NguyenThiThuyLinh\obj\Debug\NguyenThiThuyLinh.Properties.Resources.resources
+D:\NguyenThiThuyLinh\obj\Debug\NguyenThiThuyLinh.csproj.GenerateResource.cache
+D:\NguyenThiThuyLinh\obj\Debug\NguyenThiThuyLinh.csproj.CoreCompileInputs.cache
+D:\NguyenThiThuyLinh\obj\Debug\NguyenThiThuyLinh.exe
+D:\NguyenThiThuyLinh\obj\Debug\NguyenThiThuyLinh.pdb
+D:\NguyenThiThuyLinh\obj\Debug\NguyenThiThuyLinh.exe.config

@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=RunLength
+comment0.text=\r\n\ \ Compilation\:\ \ javac\ RunLength.java\r\n\ \ Execution\:\ \ \ \ java\ RunLength\ -\ <\ input.txt\ \ \ (compress)\r\n\ \ Execution\:\ \ \ \ java\ RunLength\ +\ <\ input.txt\ \ \ (expand)\r\n\ \ Dependencies\:\ BinaryIn.java\ BinaryOut.java\r\n\ \ Data\ files\:\ \ \ https\://algs4.cs.princeton.edu/55compression/4runs.bin\r\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ https\://algs4.cs.princeton.edu/55compression/q32x48.bin\r\n\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ https\://algs4.cs.princeton.edu/55compression/q64x96.bin\r\n\r\n\ \ Compress\ or\ expand\ binary\ input\ from\ standard\ input\ using\r\n\ \ run-length\ encoding.\r\n\r\n\ \ %\ java\ BinaryDump\ 40\ <\ 4runs.bin\r\n\ \ 0000000000000001111111000000011111111111\r\n\ \ 40\ bits\r\n\r\n\ \ This\ has\ runs\ of\ 15\ 0s,\ 7\ 1s,\ 7\ 0s,\ and\ 11\ 1s.\r\n\r\n\ \ %\ java\ RunLength\ -\ <\ 4runs.bin\ |\ java\ HexDump\r\n\ \ 0f\ 07\ 07\ 0b\r\n\ \ 4\ bytes\r\n\r\n
+comment1.params=
+comment1.target=RunLength()
+comment2.params=
+comment2.target=void\ expand()
+comment3.params=
+comment3.target=void\ compress()
+comment4.params=args
+comment4.target=void\ main(java.lang.String[])
+numComments=5

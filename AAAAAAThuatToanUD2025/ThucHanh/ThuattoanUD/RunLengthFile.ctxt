@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=RunLengthFile
+comment1.params=inputFile\ outputFile
+comment1.target=void\ compress(java.lang.String,\ java.lang.String)
+comment1.text=\r\n\ N\u00E9n\ file\ nh\u1ECB\ ph\u00E2n\ input\ th\u00E0nh\ file\ output\ (Run-length\ encoding)\r\n
+comment2.params=inputFile\ outputFile
+comment2.target=void\ expand(java.lang.String,\ java.lang.String)
+comment2.text=\r\n\ Gi\u1EA3i\ n\u00E9n\ file\ n\u00E9n\ input\ th\u00E0nh\ file\ output\r\n
+comment3.params=f1\ f2
+comment3.target=boolean\ compareFiles(java.lang.String,\ java.lang.String)
+comment3.text=\r\n\ So\ s\u00E1nh\ 2\ file\ byte\ theo\ byte\r\n
+comment4.params=fileName\ bitsPerLine
+comment4.target=void\ dumpFile(java.lang.String,\ int)
+comment4.text=\r\n\ Dump\ n\u1ED9i\ dung\ file\ d\u01B0\u1EDBi\ d\u1EA1ng\ bit\ (d\u00F9ng\ BinaryDump\ logic)\r\n
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+comment5.text=\r\n\ Demo\:\ n\u00E9n\ \u2192\ bung\ \u2192\ so\ s\u00E1nh\ \u2192\ dump\r\n
+numComments=6

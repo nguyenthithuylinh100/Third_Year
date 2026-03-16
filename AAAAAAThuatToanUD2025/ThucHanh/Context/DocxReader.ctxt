@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=DocxReader
+comment1.params=filePath
+comment1.target=java.lang.String\ readDocx(java.lang.String)
+comment2.params=s\ alpha
+comment2.target=java.lang.String\ normalizeForAlphabet(java.lang.String,\ Alphabet)
+numComments=3

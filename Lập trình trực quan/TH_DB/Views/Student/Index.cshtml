@@ -1,0 +1,26 @@
+﻿
+@model IEnumerable<TH_DB.Models.Entities.Student>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Full Name</th>
+            <th>Date of birth</th>
+            <th>IsMale</th>
+            <th>Faculty</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var s in Model)
+        {
+            <tr>
+                <td>@s.StudentId</td>
+                <td>@s.FullName</td>
+                <td>@s.DateOfBirth</td>
+                <td>@s.IsMale</td>
+                <td>@s.Faculty.FacultyName</td>
+               
+            </tr>
+        }
+	</tbody>
+</table>

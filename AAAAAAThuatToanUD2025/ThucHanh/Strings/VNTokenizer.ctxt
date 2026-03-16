@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=VNTokenizer
+comment1.params=text
+comment1.target=java.util.List\ tokenize(java.lang.String)
+comment1.text=Tr\u1EA3\ v\u1EC1\ danh\ s\u00E1ch\ token\ (gi\u1EEF\ nguy\u00EAn\ 'h\u1ECDc_sinh'\ nh\u01B0\ VnCoreNLP)
+comment2.params=text
+comment2.target=java.lang.String\ tokenizeToString(java.lang.String)
+comment2.text=Chu\u1EA9n\ ho\u00E1\ th\u00E0nh\ 1\ chu\u1ED7i\ \u0111\u00E3\ t\u00E1ch\ t\u1EEB\ (c\u00E1c\ token\ c\u00E1ch\ nhau\ b\u1EDFi\ kho\u1EA3ng\ tr\u1EAFng)
+numComments=3
